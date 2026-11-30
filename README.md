@@ -1,2 +1,60 @@
 # gaming-media-industry-watch
 Gaming and Media data archive
+
+# Gaming & Media Industry Watch (GMIW)
+
+An independent, source-led archive for developments across gaming, entertainment, technology, media, consumer rights, and digital preservation. The archive is designed to preserve what was known, when it was known, and how each claim was assessed.
+
+## Current state
+
+This repository now contains the initial rules, schemas, validation script, and a dated project handoff. It does **not** contain the prior canonical research registers or the wider research archive. The handoff says earlier attempted register updates were not successfully saved; this foundation does not claim those updates were imported.
+
+Handoff notes are not independently verified event records. The supplied Central Hub is preserved in `historical/hand-offs/2026-11-30_GMIW_CENTRAL_HUB.md` and is the only source represented in the initial source index.
+
+## Start here
+
+- [`PROJECT_RULES.md`](PROJECT_RULES.md) — evidence, sourcing, preservation, and safety rules
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to make small, reviewable changes
+- [`research/UPDATE_WORKFLOW.md`](research/UPDATE_WORKFLOW.md) — repeatable research and update process
+- [`research/IMPORT_STATUS.md`](research/IMPORT_STATUS.md) — what has and has not been imported
+- [`data/README.md`](data/README.md) — structured-data layout and initial boundaries
+- [`schemas/`](schemas/) — JSON Schemas for events, sources, companies, games, timelines, and handoff notes
+- [`website/FUTURE_INTERACTIVE_DATABASE.md`](website/FUTURE_INTERACTIVE_DATABASE.md) — vendor-neutral website roadmap
+- [`CHANGELOG.md`](CHANGELOG.md) — dated archive-structure changes
+
+## Validate data
+
+Run the built-in checks with Node.js:
+
+```sh
+node scripts/validate-data.mjs
+```
+
+The validator checks JSON syntax, required fields, stable unique IDs, dates, status/category values, source references, and internal record references. It flags potential duplicate event titles instead of deleting or merging anything. Optional source-link checks can be run with:
+
+```sh
+node scripts/validate-data.mjs --check-links
+```
+
+## Archive structure
+
+```text
+data/
+  events/                 # structured event records, added only after source review
+  handoff-notes.json      # clearly labeled notes from the supplied project handoff
+sources/
+  source-index.json       # source metadata and record references
+research/                 # readable research notes and update workflow
+timelines/                # chronological views that refer to stable record IDs
+historical/
+  hand-offs/              # preserved, dated project handoffs
+schemas/                  # JSON Schema definitions
+scripts/                  # non-destructive validation and maintenance tools
+website/                  # future site architecture and roadmap
+```
+
+Category-specific folders should be added when source material is inventoried. Empty placeholders are intentionally avoided so the repository does not imply that research has already been imported.
+
+## Public access and reuse
+
+The repository is public and readable without an account. No reuse license has been added; public visibility should not be read as a grant of copyright or reuse rights. Do not add credentials, private personal information, or restricted material.

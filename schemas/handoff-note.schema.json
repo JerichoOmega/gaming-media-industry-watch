@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JerichoOmega/gaming-media-industry-watch/blob/main/schemas/handoff-note.schema.json",
+  "title": "GMIW Handoff Note",
+  "description": "A project-navigation note preserved from a handoff. It is not a canonical event record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "category",
+    "tag",
+    "statusLabel",
+    "summary",
+    "status",
+    "confidence",
+    "evidenceType",
+    "sourceIds",
+    "asOf",
+    "verification",
+    "caveats"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 1 },
+    "tag": { "type": "string", "minLength": 1 },
+    "statusLabel": { "type": "string", "minLength": 1 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "gaming-industry",
+        "platforms-hardware",
+        "game-specific-tracking",
+        "studios-publishers",
+        "ai-game-development",
+        "legal-consumer-rights",
+        "physical-media-preservation",
+        "entertainment-media"
+      ]
+    },
+    "summary": { "type": "string", "minLength": 1 },
+    "status": {
+      "type": "string",
+      "enum": ["confirmed", "reported", "disputed", "unverified", "speculation", "resolved"]
+    },
+    "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+    "evidenceType": { "type": "string", "const": "project-handoff" },
+    "sourceIds": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "asOf": { "type": "string", "format": "date" },
+    "verification": { "type": "string", "enum": ["not-independently-verified", "audited"] },
+    "caveats": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "helix-baseline-handoff-2026-11-30",
+    "title": "Project Helix: official baseline and rumor boundary",
+    "category": "platforms-hardware",
+    "tag": "Helix",
+    "statusLabel": "Official baseline + reported concepts",
+    "summary": "The supplied Central Hub summarizes the official baseline as next-generation Xbox hardware designed to play Xbox console and PC games, using a custom AMD SoC, with developer alpha hardware planned for 2027. This repository has not checked the underlying announcement.",
+    "status": "unverified",
+    "confidence": "low",
+    "evidenceType": "project-handoff",
+    "sourceIds": [
+      "gmiw-central-hub-2026-11-30"
+    ],
+    "asOf": "2026-11-30",
+    "verification": "not-independently-verified",
+    "caveats": [
+      "The Hub says no consumer release date, price, full Windows desktop, third-party storefront policy, optical drive, or free multiplayer commitment was verified from an official announcement.",
+      "Rumored Helix concepts and causal explanations must remain attributed reporting, not official specifications."
+    ]
+  },
+  {
+    "id": "gta-vi-alleged-build-handoff-2026-11-30",
+    "title": "GTA VI alleged Xbox build or executable",
+    "category": "game-specific-tracking",
+    "tag": "GTA VI",
+    "statusLabel": "Reported / claimed; authenticity unestablished",
+    "summary": "The supplied Central Hub describes an alleged Xbox build or executable whose authenticity was not independently established in the reviewed material. It explicitly says this is not a Windows release and does not establish a working PC port.",
+    "status": "unverified",
+    "confidence": "low",
+    "evidenceType": "project-handoff",
+    "sourceIds": [
+      "gmiw-central-hub-2026-11-30"
+    ],
+    "asOf": "2026-11-30",
+    "verification": "not-independently-verified",
+    "caveats": [
+      "Do not present the alleged build as authenticated or a PC port as working.",
+      "The Hub warns about malware and fake downloads; do not access or execute alleged leaked files.",
+      "Static recompilation, translation layers, compatibility, and emulation are distinct approaches and require separate evidence."
+    ]
+  },
+  {
+    "id": "xbox-gdk-claim-handoff-2026-11-30",
+    "title": "Alleged Xbox GDK leak",
+    "category": "platforms-hardware",
+    "tag": "Xbox GDK",
+    "statusLabel": "Unverified / disputed",
+    "summary": "The supplied Central Hub labels the alleged Xbox GDK leak UNVERIFIED / DISPUTED. It says no authenticated leak or demonstrated emulator or recompiler milestone attributed to a confidential Microsoft GDK had been established in the reviewed material.",
+    "status": "disputed",
+    "confidence": "low",
+    "evidenceType": "project-handoff",
+    "sourceIds": [
+      "gmiw-central-hub-2026-11-30"
+    ],
+    "asOf": "2026-11-30",
+    "verification": "not-independently-verified",
+    "caveats": [
+      "This note records the Hub's assessment only; it is not an independent audit of the underlying evidence.",
+      "Do not attribute technical milestones to a confidential GDK without authenticated evidence."
+    ]
+  },
+  {
+    "id": "recompilation-compatibility-handoff-2026-11-30",
+    "title": "Unofficial recompilation, translation, and compatibility work",
+    "category": "platforms-hardware",
+    "tag": "Milestones",
+    "statusLabel": "Project self-reports require separate checking",
+    "summary": "The Central Hub says static recompilation, translation layers, and Xbox compatibility or emulation are distinct approaches and should not be collapsed into one claim.",
+    "status": "unverified",
+    "confidence": "low",
+    "evidenceType": "project-handoff",
+    "sourceIds": [
+      "gmiw-central-hub-2026-11-30"
+    ],
+    "asOf": "2026-11-30",
+    "verification": "not-independently-verified",
+    "caveats": [
+      "Track each project's source, milestone, and evidence separately: boot, menu, world, movement, gameplay, or completion.",
+      "The Hub says project self-reports and trackers are not benchmarks."
+    ]
+  },
+  {
+    "id": "leonida-takedown-handoff-2026-11-30",
+    "title": "Leonida takedown context",
+    "category": "legal-consumer-rights",
+    "tag": "Leonida",
+    "statusLabel": "Reported; continuity unresolved",
+    "summary": "The Central Hub notes a reported Take-Two DMCA action or takedown in connection with Leonida.",
+    "status": "reported",
+    "confidence": "low",
+    "evidenceType": "project-handoff",
+    "sourceIds": [
+      "gmiw-central-hub-2026-11-30"
+    ],
+    "asOf": "2026-11-30",
+    "verification": "not-independently-verified",
+    "caveats": [
+      "The Hub says continuity, forks, and technical progress require separate verification.",
+      "This repository has not independently checked the reported legal action."
+    ]
+  },
+  {
+    "id": "video-analysis-register-state-handoff-2026-11-30",
+    "title": "Video-analysis reference and unsaved register updates",
+    "category": "gaming-industry",
+    "tag": "Provenance",
+    "statusLabel": "Handoff / audit required",
+    "summary": "The Central Hub points to an OCR and transcript reconstruction based on a user-provided screen recording, not a verbatim independently downloaded transcript.",
+    "status": "reported",
+    "confidence": "low",
+    "evidenceType": "project-handoff",
+    "sourceIds": [
+      "gmiw-central-hub-2026-11-30"
+    ],
+    "asOf": "2026-11-30",
+    "verification": "not-independently-verified",
+    "caveats": [
+      "The Hub says previous attempted register updates were not successfully saved.",
+      "Do not assume the video review is incorporated into canonical registers; a wider consolidation audit remains outstanding."
+    ]
+  },
+  {
+    "id": "ai-productivity-claims-handoff-2026-11-30",
+    "title": "AI productivity claims",
+    "category": "ai-game-development",
+    "tag": "AI",
+    "statusLabel": "Trend signal; no measured gain established",
+    "summary": "The Central Hub treats AI as a trend signal only.",
+    "status": "unverified",
+    "confidence": "low",
+    "evidenceType": "project-handoff",
+    "sourceIds": [
+      "gmiw-central-hub-2026-11-30"
+    ],
+    "asOf": "2026-11-30",
+    "verification": "not-independently-verified",
+    "caveats": [
+      "Do not claim measured productivity gains without project evidence, reproducible results, or developer disclosure."
+    ]
+  },
+  {
+    "id": "preservation-security-legal-boundaries-handoff-2026-11-30",
+    "title": "Preservation, security, piracy, and legal enforcement",
+    "category": "physical-media-preservation",
+    "tag": "Boundaries",
+    "statusLabel": "Separate lines of inquiry",
+    "summary": "The Central Hub directs researchers to keep preservation value, platform security risk, piracy, malware, and legal enforcement as distinct tracks.",
+    "status": "reported",
+    "confidence": "low",
+    "evidenceType": "project-handoff",
+    "sourceIds": [
+      "gmiw-central-hub-2026-11-30"
+    ],
+    "asOf": "2026-11-30",
+    "verification": "not-independently-verified",
+    "caveats": [
+      "Technical access does not automatically imply lawful or complete preservation."
+    ]
+  }
+]

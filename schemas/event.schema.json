@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JerichoOmega/gaming-media-industry-watch/blob/main/schemas/event.schema.json",
+  "title": "GMIW Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "category",
+    "entities",
+    "event_date",
+    "date_precision",
+    "date_added",
+    "last_updated",
+    "summary",
+    "details",
+    "status",
+    "confidence",
+    "evidence_type",
+    "sources",
+    "related_records",
+    "historical_context",
+    "developments",
+    "notes",
+    "tags",
+    "archived"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 1 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "gaming-industry",
+        "platforms-hardware",
+        "game-specific-tracking",
+        "studios-publishers",
+        "ai-game-development",
+        "legal-consumer-rights",
+        "physical-media-preservation",
+        "entertainment-media"
+      ]
+    },
+    "subcategory": { "type": ["string", "null"] },
+    "entities": { "type": "array", "items": { "type": "string" } },
+    "event_date": { "type": ["string", "null"], "format": "date" },
+    "date_precision": { "type": "string", "enum": ["exact", "month", "year", "unknown"] },
+    "date_added": { "type": "string", "format": "date" },
+    "last_updated": { "type": "string", "format": "date" },
+    "summary": { "type": "string", "minLength": 1 },
+    "details": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["confirmed", "reported", "disputed", "unverified", "speculation", "resolved"]
+    },
+    "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+    "evidence_type": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "official-announcement",
+          "primary-source",
+          "independently-corroborated-reporting",
+          "credible-journalism",
+          "industry-insider-reporting",
+          "community-self-report",
+          "unverified-claim",
+          "rumor",
+          "speculation",
+          "prediction",
+          "disputed",
+          "unknown-unresolved"
+        ]
+      }
+    },
+    "sources": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "related_records": { "type": "array", "items": { "type": "string" } },
+    "historical_context": { "type": "string" },
+    "developments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date_added", "summary", "status", "sources"],
+        "properties": {
+          "date_added": { "type": "string", "format": "date" },
+          "summary": { "type": "string", "minLength": 1 },
+          "status": {
+            "type": "string",
+            "enum": ["confirmed", "reported", "disputed", "unverified", "speculation", "resolved"]
+          },
+          "sources": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "notes": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "archived": { "type": "boolean" }
+  }
+}

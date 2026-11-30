@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JerichoOmega/gaming-media-industry-watch/blob/main/schemas/company.schema.json",
+  "title": "GMIW Company",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "parentCompany", "majorFranchises", "studios", "leadership", "events", "sources", "notes"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "parentCompany": { "type": ["string", "null"] },
+    "majorFranchises": { "type": "array", "items": { "type": "string" } },
+    "studios": { "type": "array", "items": { "type": "string" } },
+    "leadership": { "type": "array", "items": { "type": "string" } },
+    "events": { "type": "array", "items": { "type": "string" } },
+    "sources": { "type": "array", "items": { "type": "string" } },
+    "notes": { "type": "string" }
+  }
+}

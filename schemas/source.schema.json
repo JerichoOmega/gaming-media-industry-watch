@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JerichoOmega/gaming-media-industry-watch/blob/main/schemas/source.schema.json",
+  "title": "GMIW Source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "publisher",
+    "url",
+    "repositoryPath",
+    "author",
+    "publicationDate",
+    "dateAccessed",
+    "sourceType",
+    "reliabilityNotes",
+    "recordsReferenced"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 1 },
+    "publisher": { "type": "string", "minLength": 1 },
+    "url": { "type": ["string", "null"], "format": "uri" },
+    "repositoryPath": { "type": ["string", "null"] },
+    "author": { "type": ["string", "null"] },
+    "publicationDate": { "type": ["string", "null"], "format": "date" },
+    "dateAccessed": { "type": "string", "format": "date" },
+    "sourceType": {
+      "type": "string",
+      "enum": [
+        "official-announcement",
+        "primary-source",
+        "government-filing",
+        "court-document",
+        "company-financial-report",
+        "direct-interview",
+        "reputable-journalism",
+        "industry-reporting",
+        "community-evidence",
+        "project-handoff",
+        "other"
+      ]
+    },
+    "reliabilityNotes": { "type": "string" },
+    "recordsReferenced": { "type": "array", "items": { "type": "string" } }
+  },
+  "anyOf": [
+    {
+      "required": ["url"],
+      "properties": { "url": { "type": "string", "format": "uri" } }
+    },
+    {
+      "required": ["repositoryPath"],
+      "properties": { "repositoryPath": { "type": "string", "minLength": 1 } }
+    }
+  ]
+}

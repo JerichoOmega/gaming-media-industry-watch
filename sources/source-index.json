@@ -1,0 +1,24 @@
+[
+  {
+    "id": "gmiw-central-hub-2026-11-30",
+    "title": "Gaming & Media Industry Watch — Central Hub",
+    "publisher": "GMIW project handoff",
+    "url": null,
+    "repositoryPath": "historical/hand-offs/2026-11-30_GMIW_CENTRAL_HUB.md",
+    "author": null,
+    "publicationDate": "2026-11-30",
+    "dateAccessed": "2026-11-30",
+    "sourceType": "project-handoff",
+    "reliabilityNotes": "A project-maintained continuation handoff supplied by the user. It is useful for navigation and for preserving the project's stated caveats, but it is not primary evidence for external claims. The handoff itself says prior attempted register updates were not successfully saved.",
+    "recordsReferenced": [
+      "helix-baseline-handoff-2026-11-30",
+      "gta-vi-alleged-build-handoff-2026-11-30",
+      "xbox-gdk-claim-handoff-2026-11-30",
+      "recompilation-compatibility-handoff-2026-11-30",
+      "leonida-takedown-handoff-2026-11-30",
+      "video-analysis-register-state-handoff-2026-11-30",
+      "ai-productivity-claims-handoff-2026-11-30",
+      "preservation-security-legal-boundaries-handoff-2026-11-30"
+    ]
+  }
+]
