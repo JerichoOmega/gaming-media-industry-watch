@@ -58,3 +58,11 @@ Category-specific folders should be added when source material is inventoried. E
 ## Public access and reuse
 
 The repository is public and readable without an account. No reuse license has been added; public visibility should not be read as a grant of copyright or reuse rights. Do not add credentials, private personal information, or restricted material.
+
+## Imported Batch 1 snapshots
+
+The original core project files from Batch 1 are preserved unchanged as dated historical snapshots. The imported `CURRENT_STATUS.md` and master index are not operational status files; consult [`research/IMPORT_STATUS.md`](research/IMPORT_STATUS.md) for dates, duplicate handling, and missing references.
+
+- [Gaming and Media Master Index (2026-11-07)](historical/imports/batch-01/Gaming_and_Media_Master_Index_2026-11-07.md)
+- [Current Status snapshot](historical/imports/batch-01/CURRENT_STATUS.md)
+- [Central Hub (2026-11-30)](historical/imports/batch-01/GMIW_CENTRAL_HUB.md)
