@@ -38,9 +38,27 @@
 - The Batch 1 master index, status snapshot, Central Hub, and handoff summaries refer to these topics or register paths. They are navigation/status summaries, not copies of either full register. Both Batch 2 files remain separate originals; no merge or authority decision was made.
 - The repository has no existing canonical research-register directory, so the files remain in the historical import archive rather than being copied into operational paths.
 
+## Batch 3 — Physical Media and Preservation
+
+**Import date:** 2026-12-01  
+**Source:** User-supplied `GMIW_Batch_3_Physical_Media_1796162589695.zip`; internal provenance in each source file is preserved.  
+**Originals preserved unchanged:** Yes. The three files were committed to `main`, then read back and SHA-256 checked against the uploaded originals. No operational copies were created and no research was merged.
+
+| Original filename | Repository location | SHA-256 |
+| --- | --- | --- |
+| `Physical_Media_and_Preservation(1).md` | `historical/imports/batch-03/Physical_Media_and_Preservation(1).md` | `93f4621489e3e902e2521158c6d02329efa21044e350f0d6a8f1c46db407bd76` |
+| `2026-11-10_Physical_Edition_Matrix_Aug10-Nov10_2026.md` | `historical/imports/batch-03/2026-11-10_Physical_Edition_Matrix_Aug10-Nov10_2026.md` | `50b7734cc392e583e86e8a39308aeaa4242f808bb1987418e21e4231c6310820` |
+| `2026-11-10_Physical_Edition_Matrix_PS5_Xbox_Deepening.md` | `historical/imports/batch-03/2026-11-10_Physical_Edition_Matrix_PS5_Xbox_Deepening.md` | `ecec86f5f77976cf07048982e4e2dcdcede9aa968acd511c2d8655acb71d5035` |
+
+### Duplicate and conflict check
+
+- No same-name target or byte-identical file was found in the repository tree before import.
+- The Batch 1 master index and Central Hub reference these canonical filenames; the Batch 1 status and index also contain dated summaries and navigation references to physical-media work. These are related historical records, not full copies of the three files. They remain unchanged; no merge or authority decision was made.
+- The `(1)` suffix in the primary register filename is preserved exactly as supplied.
+
 ### Missing references and remaining imports
 
-The Batch 1 master index lists five other core registers not present in the repository tree checked for Batch 2: Physical Media and Preservation, AI and Game Development, Studios and Publishers, Hardware and Platforms, and Game-Specific Tracking. Supporting research references, historical checkpoints, source archives, workbooks, and other specialized records also remain unimported or unaudited. References have not been audited against any external archive. The overall migration is not complete.
+The Batch 1 master index lists four other core registers not present in the repository tree checked for Batch 3: AI and Game Development, Studios and Publishers, Hardware and Platforms, and Game-Specific Tracking. Supporting research references, historical checkpoints, source archives, workbooks, and other specialized records also remain unimported or unaudited. References have not been audited against any external archive. The overall migration is not complete.
 
 ## Available in this repository
 
@@ -48,13 +66,14 @@ The Batch 1 master index lists five other core registers not present in the repo
 - The user-provided Central Hub, preserved as a dated handoff and as the Batch 1 historical import.
 - The Batch 1 master index and `CURRENT_STATUS.md`, preserved as historical snapshots only.
 - The Batch 2 PlayStation Security and Legal/Consumer Rights registers, preserved as historical source documents only.
+- The Batch 3 Physical Media and Preservation register and two physical-edition matrices, preserved as historical source documents only.
 - A source index entry describing that handoff.
 - Eight structured handoff notes that preserve its caveats.
 - Project rules, schemas, an update workflow, and validation tooling.
 
 ## Not imported or audited
 
-The PlayStation Security and Legal/Consumer Rights originals are preserved under `historical/imports/batch-02/`; they have not been merged into current operational registers. The other five core registers, supporting research references, historical checkpoints, source archives, workbooks, and specialized records referenced by the imported index and Central Hub were not included in Batches 1 or 2. Their contents, completeness, and latest state remain unknown here. The imported index and status files remain snapshots, not substitutes for those records.
+The PlayStation Security, Legal and Consumer Rights, and Physical Media and Preservation originals are preserved in their batch folders; the two Batch 3 matrices are also archived there. None has been merged into an operational register. The other four core registers, supporting research references, historical checkpoints, source archives, workbooks, and specialized records referenced by the imported index and Central Hub were not included in Batches 1–3. Their contents, completeness, and latest state remain unknown here. The imported index and status files remain snapshots, not substitutes for those records.
 
 The Central Hub says previous attempted register updates were not successfully saved. This repository does not claim those updates were incorporated. Do not update `CURRENT_STATUS.md` or claim a broader migration is complete until the relevant materials are inventoried and audited.
 

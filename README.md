@@ -7,7 +7,7 @@ An independent, source-led archive for developments across gaming, entertainment
 
 ## Current state
 
-This repository contains the initial foundation and preserves original project snapshots from Batch 1 plus two register exports from Batch 2. It does **not** yet have an operational canonical register set or the wider research archive. The handoff says earlier attempted register updates were not successfully saved; the imported snapshots do not claim those updates were incorporated.
+This repository contains the initial foundation and preserves original project snapshots from Batch 1 plus research-register and matrix exports from Batches 2 and 3. It does **not** yet have an operational canonical register set or the wider research archive. The handoff says earlier attempted register updates were not successfully saved; the imported snapshots do not claim those updates were incorporated.
 
 Handoff notes are not independently verified event records. The supplied Central Hub is preserved in `historical/hand-offs/2026-11-30_GMIW_CENTRAL_HUB.md` and is the only source represented in the initial source index.
 
@@ -51,6 +51,7 @@ historical/
   imports/
     batch-01/             # original core project snapshots
     batch-02/             # original PlayStation and legal-register snapshots
+    batch-03/             # original physical-media register and matrix snapshots
 schemas/                  # JSON Schema definitions
 scripts/                  # non-destructive validation and maintenance tools
 website/                  # future site architecture and roadmap
@@ -76,3 +77,11 @@ These original register exports are preserved unchanged as historical source doc
 
 - [PlayStation Security](historical/imports/batch-02/PlayStation_Security.md)
 - [Legal and Consumer Rights](historical/imports/batch-02/Legal_and_Consumer_Rights.md)
+
+## Imported Batch 3 physical-media snapshots
+
+These three original files are preserved unchanged, including the `(1)` suffix in the register filename. They remain historical source documents rather than operational copies; see [`research/IMPORT_STATUS.md`](research/IMPORT_STATUS.md) for hashes and related-file notes.
+
+- [Physical Media and Preservation register](historical/imports/batch-03/Physical_Media_and_Preservation(1).md)
+- [Physical-edition matrix, August–November 2026](historical/imports/batch-03/2026-11-10_Physical_Edition_Matrix_Aug10-Nov10_2026.md)
+- [PS5 and Xbox physical-edition deepening matrix](historical/imports/batch-03/2026-11-10_Physical_Edition_Matrix_PS5_Xbox_Deepening.md)
