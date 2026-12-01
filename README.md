@@ -7,7 +7,7 @@ An independent, source-led archive for developments across gaming, entertainment
 
 ## Current state
 
-This repository contains the initial foundation and preserves three original research-archive snapshots across Batches 1 and 2, including two register exports. It does **not** yet have an operational canonical register set or the wider research archive. The handoff says earlier attempted register updates were not successfully saved; the imported snapshots do not claim those updates were incorporated.
+This repository contains the initial foundation and preserves original project snapshots from Batch 1 plus two register exports from Batch 2. It does **not** yet have an operational canonical register set or the wider research archive. The handoff says earlier attempted register updates were not successfully saved; the imported snapshots do not claim those updates were incorporated.
 
 Handoff notes are not independently verified event records. The supplied Central Hub is preserved in `historical/hand-offs/2026-11-30_GMIW_CENTRAL_HUB.md` and is the only source represented in the initial source index.
 
