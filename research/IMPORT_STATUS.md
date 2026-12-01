@@ -21,25 +21,43 @@
 - `CURRENT_STATUS.md` states `2026-11-10 13:02 Central` as its status date but also contains later appendices through at least 2026-11-22. It is preserved as supplied and is not treated as current status.
 - No duplicate of the imported master index or status file was found in the repository tree before import.
 
+## Batch 2 — PlayStation Security and Legal/Consumer Rights
+
+**Import date:** 2026-12-01  
+**Source:** Original research-register exports from the ChatGPT Library, delivered in `GMIW_Batch_2_PlayStation_Consumer_Rights.zip`  
+**Originals preserved unchanged:** Yes. Both are archived as source documents; no operational copies were created and no content was merged.
+
+| Original filename | Repository location | SHA-256 |
+| --- | --- | --- |
+| `PlayStation_Security.md` | `historical/imports/batch-02/PlayStation_Security.md` | `9a4638fdc78e0efdc2946d6c8fe8312495d41a133f10ff76e403d22858e7fbae` |
+| `Legal_and_Consumer_Rights.md` | `historical/imports/batch-02/Legal_and_Consumer_Rights.md` | `340495284cf50d2d8dcde7b8092c20e2ae0eaf739c96041a13571f71ae458fef` |
+
+### Duplicate and conflict check
+
+- No same-name target or byte-identical copy of either register was found in the repository tree before import.
+- The Batch 1 master index, status snapshot, Central Hub, and handoff summaries refer to these topics or register paths. They are navigation/status summaries, not copies of either full register. Both Batch 2 files remain separate originals; no merge or authority decision was made.
+- The repository has no existing canonical research-register directory, so the files remain in the historical import archive rather than being copied into operational paths.
+
 ### Missing references and remaining imports
 
-The master index and status snapshot refer to canonical research registers, supporting research references, historical checkpoints, source archives, and workbooks that were not in Batch 1 and are not present in the repository tree checked for this import. Those references have not been audited against any external archive. The seven core topic registers and the wider research archive remain unimported; the overall migration is not complete.
+The Batch 1 master index lists five other core registers not present in the repository tree checked for Batch 2: Physical Media and Preservation, AI and Game Development, Studios and Publishers, Hardware and Platforms, and Game-Specific Tracking. Supporting research references, historical checkpoints, source archives, workbooks, and other specialized records also remain unimported or unaudited. References have not been audited against any external archive. The overall migration is not complete.
 
 ## Available in this repository
 
 - Requirements from the supplied project brief, reflected in `PROJECT_RULES.md` and `CONTRIBUTING.md`. The original brief is not archived in this repository.
 - The user-provided Central Hub, preserved as a dated handoff and as the Batch 1 historical import.
 - The Batch 1 master index and `CURRENT_STATUS.md`, preserved as historical snapshots only.
+- The Batch 2 PlayStation Security and Legal/Consumer Rights registers, preserved as historical source documents only.
 - A source index entry describing that handoff.
 - Eight structured handoff notes that preserve its caveats.
 - Project rules, schemas, an update workflow, and validation tooling.
 
 ## Not imported or audited
 
-The canonical research registers, supporting research references, historical checkpoints, source archives, and workbooks referenced by the imported master index and Central Hub were not included in Batch 1. Their contents, completeness, and latest state therefore remain unknown here. The imported master index and `CURRENT_STATUS.md` are snapshots, not substitutes for those records.
+The PlayStation Security and Legal/Consumer Rights originals are preserved under `historical/imports/batch-02/`; they have not been merged into current operational registers. The other five core registers, supporting research references, historical checkpoints, source archives, workbooks, and specialized records referenced by the imported index and Central Hub were not included in Batches 1 or 2. Their contents, completeness, and latest state remain unknown here. The imported index and status files remain snapshots, not substitutes for those records.
 
 The Central Hub says previous attempted register updates were not successfully saved. This repository does not claim those updates were incorporated. Do not update `CURRENT_STATUS.md` or claim a broader migration is complete until the relevant materials are inventoried and audited.
 
-## Safe next import
+## Remaining migration
 
-When the archive is supplied, inventory every file before changing anything. Map canonical documents, duplicates, snapshots, source indexes, incomplete research, and unsupported file types. Preserve original files unchanged and use a reviewed import map before adding derived records.
+For a later batch, inventory every supplied file before changing anything. Map canonical documents, duplicates, snapshots, source indexes, incomplete research, and unsupported file types. Preserve original files unchanged and use a reviewed import map before adding derived records.

@@ -7,7 +7,7 @@ An independent, source-led archive for developments across gaming, entertainment
 
 ## Current state
 
-This repository now contains the initial rules, schemas, validation script, and a dated project handoff. It does **not** contain the prior canonical research registers or the wider research archive. The handoff says earlier attempted register updates were not successfully saved; this foundation does not claim those updates were imported.
+This repository contains the initial foundation and preserves three original research-archive snapshots across Batches 1 and 2, including two register exports. It does **not** yet have an operational canonical register set or the wider research archive. The handoff says earlier attempted register updates were not successfully saved; the imported snapshots do not claim those updates were incorporated.
 
 Handoff notes are not independently verified event records. The supplied Central Hub is preserved in `historical/hand-offs/2026-11-30_GMIW_CENTRAL_HUB.md` and is the only source represented in the initial source index.
 
@@ -48,6 +48,9 @@ research/                 # readable research notes and update workflow
 timelines/                # chronological views that refer to stable record IDs
 historical/
   hand-offs/              # preserved, dated project handoffs
+  imports/
+    batch-01/             # original core project snapshots
+    batch-02/             # original PlayStation and legal-register snapshots
 schemas/                  # JSON Schema definitions
 scripts/                  # non-destructive validation and maintenance tools
 website/                  # future site architecture and roadmap
@@ -66,3 +69,10 @@ The original core project files from Batch 1 are preserved unchanged as dated hi
 - [Gaming and Media Master Index (2026-11-07)](historical/imports/batch-01/Gaming_and_Media_Master_Index_2026-11-07.md)
 - [Current Status snapshot](historical/imports/batch-01/CURRENT_STATUS.md)
 - [Central Hub (2026-11-30)](historical/imports/batch-01/GMIW_CENTRAL_HUB.md)
+
+## Imported Batch 2 register snapshots
+
+These original register exports are preserved unchanged as historical source documents. They were not merged into operational copies; see [`research/IMPORT_STATUS.md`](research/IMPORT_STATUS.md) for provenance and duplicate-check results.
+
+- [PlayStation Security](historical/imports/batch-02/PlayStation_Security.md)
+- [Legal and Consumer Rights](historical/imports/batch-02/Legal_and_Consumer_Rights.md)
