@@ -1,10 +1,10 @@
 # Import Status
 
-**Status date:** 2026-11-30
+**Status date:** 2026-12-01
 
 ## Batch 1 — core project files
 
-**Import date:** 2026-11-30  
+**Import date:** 2026-12-01  
 **Source:** `GMIW_Batch_1_Core_Transfer.zip`  
 **Originals preserved unchanged:** Yes. The three Markdown files are stored as historical snapshots; no operational copy was created.
 
